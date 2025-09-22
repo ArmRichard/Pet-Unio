@@ -5,5 +5,6 @@ data class Note(
     val title: String? = null,
     val content: String? = null,
     val createdAt: String? = null,
-    val authorId: String
+    val authorId: String,
+    val petId: String? = null
 )
